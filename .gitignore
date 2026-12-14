@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 .idea/
 reports/*.html
+!reports/test_report.html
 screenshots/*
 !screenshots/defects/
 !screenshots/framework_issues/
