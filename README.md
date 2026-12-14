@@ -49,14 +49,7 @@ SauceDemo_Automation_Project/
 │   └── test_regression.py        # 2 tests
 ├── tools/
 │   ├── defect_exploration.py     # explores intentionally impaired accounts
-│   ├── verify_visual_user_prices.py
-│   └── build_presentation.py     # generates the PowerPoint deck
-├── docs/
-│   ├── test_plan.md              # strategy, scope, environment, results
-│   ├── test_cases.md             # 63 documented test cases
-│   ├── presentation_outline.md   # slide-by-slide outline and demo script
-│   ├── defense_qa.md             # likely defense questions and answers
-│   └── SauceDemo_Automation_Presentation.pptx
+│   └── verify_visual_user_prices.py
 ├── reports/
 │   ├── test_report.html          # generated HTML report
 │   ├── defect_report.md          # 9 defects + automation errors
@@ -68,7 +61,6 @@ SauceDemo_Automation_Project/
 ├── conftest.py                   # driver fixture + screenshot-on-failure hook
 ├── pytest.ini                    # report options + markers
 ├── requirements.txt
-├── requirements-dev.txt          # adds python-pptx for rebuilding the deck
 └── README.md
 ```
 
@@ -140,21 +132,6 @@ Test types include positive, negative, boundary, UI, data validation, smoke, and
 - `screenshots/defects/` - visual evidence for application defects.
 - `screenshots/framework_issues/` - evidence for automation issues fixed during development (includes proof that screenshot-on-failure works).
 - Failure screenshots from a test run are saved to `screenshots/` automatically and also embedded in the HTML report.
-
-## Documentation and presentation
-
-- `docs/test_plan.md` - test strategy, scope, environment, risks, and results
-- `docs/test_cases.md` - all 63 test cases with IDs, types, and expected results
-- `docs/defense_qa.md` - likely defense questions with prepared answers
-- `docs/presentation_outline.md` - slide-by-slide outline and demo script
-- `docs/SauceDemo_Automation_Presentation.pptx` - 12-slide presentation with speaker notes
-
-Rebuild the deck after editing the generator:
-
-```powershell
-.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.venv\Scripts\python.exe tools\build_presentation.py
-```
 
 ## Defect summary
 
