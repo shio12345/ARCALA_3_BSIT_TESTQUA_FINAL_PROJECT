@@ -1,0 +1,239 @@
+{
+  "standard_user": {
+    "login_seconds": 0.62,
+    "names": [
+      "Sauce Labs Backpack",
+      "Sauce Labs Bike Light",
+      "Sauce Labs Bolt T-Shirt",
+      "Sauce Labs Fleece Jacket",
+      "Sauce Labs Onesie",
+      "Test.allTheThings() T-Shirt (Red)"
+    ],
+    "images": [
+      {
+        "src": "sauce-backpack-1200x1500-CjRW-Djj.jpg",
+        "loaded": true
+      },
+      {
+        "src": "bike-light-1200x1500-DxcZRFOA.jpg",
+        "loaded": true
+      },
+      {
+        "src": "bolt-shirt-1200x1500-mR0ldpVS.jpg",
+        "loaded": true
+      },
+      {
+        "src": "sauce-pullover-1200x1500-BfbI-PSd.jpg",
+        "loaded": true
+      },
+      {
+        "src": "red-onesie-1200x1500-BrSuq0ic.jpg",
+        "loaded": true
+      },
+      {
+        "src": "red-tatt-1200x1500-E-qp6aYf.jpg",
+        "loaded": true
+      }
+    ],
+    "unique_image_srcs": 6,
+    "broken_image_count": 0,
+    "layout": {
+      "cart_link": {
+        "x": 1460.8,
+        "y": 10,
+        "w": 40,
+        "h": 40
+      },
+      "badge": {
+        "x": 1480.8,
+        "y": 10,
+        "w": 20,
+        "h": 20
+      },
+      "menu": {
+        "x": 20,
+        "y": 20,
+        "w": 20,
+        "h": 20
+      },
+      "sort": {
+        "x": 1276.6,
+        "y": 69.6,
+        "w": 223,
+        "h": 30
+      },
+      "image": {
+        "h": 238.40000915527344,
+        "nh": 960,
+        "nw": 640,
+        "w": 158.9250030517578,
+        "x": 231.1999969482422,
+        "y": 154.40000915527344
+      }
+    }
+  },
+  "problem_user": {
+    "names": [
+      "Sauce Labs Backpack",
+      "Sauce Labs Bike Light",
+      "Sauce Labs Bolt T-Shirt",
+      "Sauce Labs Fleece Jacket",
+      "Sauce Labs Onesie",
+      "Test.allTheThings() T-Shirt (Red)"
+    ],
+    "images": [
+      {
+        "src": "sl-404-Cq1a9k9X.jpg",
+        "loaded": true
+      },
+      {
+        "src": "sl-404-Cq1a9k9X.jpg",
+        "loaded": true
+      },
+      {
+        "src": "sl-404-Cq1a9k9X.jpg",
+        "loaded": true
+      },
+      {
+        "src": "sl-404-Cq1a9k9X.jpg",
+        "loaded": true
+      },
+      {
+        "src": "sl-404-Cq1a9k9X.jpg",
+        "loaded": true
+      },
+      {
+        "src": "sl-404-Cq1a9k9X.jpg",
+        "loaded": true
+      }
+    ],
+    "unique_image_srcs": 1,
+    "broken_image_count": 0,
+    "sort": {
+      "default": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "after_lohi": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Bolt T-Shirt",
+        "Sauce Labs Fleece Jacket",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+      ],
+      "sort_changed": false
+    },
+    "cart": {
+      "add_results": [
+        {
+          "name": "Sauce Labs Backpack",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Sauce Labs Bike Light",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Sauce Labs Bolt T-Shirt",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Sauce Labs Fleece Jacket",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Sauce Labs Onesie",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "button_text": "Add to cart"
+        }
+      ],
+      "badge": "0"
+    }
+  },
+  "error_user": {
+    "cart": {
+      "add_results": [
+        {
+          "name": "Sauce Labs Backpack",
+          "button_text": "Remove"
+        },
+        {
+          "name": "Sauce Labs Bike Light",
+          "button_text": "Remove"
+        },
+        {
+          "name": "Sauce Labs Bolt T-Shirt",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Sauce Labs Fleece Jacket",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Sauce Labs Onesie",
+          "button_text": "Add to cart"
+        },
+        {
+          "name": "Test.allTheThings() T-Shirt (Red)",
+          "button_text": "Add to cart"
+        }
+      ],
+      "badge": "2"
+    },
+    "checkout": {
+      "items_before": 2,
+      "remove_result": "not removed",
+      "items_after": 2,
+      "checkout": "did not reach checkout step one",
+      "url_after_checkout_click": "https://www.saucedemo.com/cart.html",
+      "errors_after_checkout_click": []
+    }
+  },
+  "visual_user": {
+    "layout": {
+      "cart_link": {
+        "x": 1274.8,
+        "y": 39.0,
+        "w": 40,
+        "h": 40
+      },
+      "badge": {
+        "x": 1295.8,
+        "y": 40.0,
+        "w": 20,
+        "h": 20
+      },
+      "menu": {
+        "x": 20,
+        "y": 20,
+        "w": 20,
+        "h": 20
+      },
+      "sort": {
+        "x": 1276.6,
+        "y": 69.6,
+        "w": 223,
+        "h": 30
+      },
+      "image": {
+        "h": 238.40000915527344,
+        "nh": 546,
+        "nw": 600,
+        "w": 261.9750061035156,
+        "x": 231.1999969482422,
+        "y": 154.40000915527344
+      }
+    }
+  },
+  "performance_glitch_user": {
+    "login_seconds": 5.73
+  }
+}
