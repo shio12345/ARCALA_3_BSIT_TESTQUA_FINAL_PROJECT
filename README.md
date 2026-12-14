@@ -7,7 +7,8 @@ UI test automation framework for [SauceDemo](https://www.saucedemo.com/), built 
 - **63 automated tests** covering all six major application modules
 - **100% pass rate** on the final full execution (63/63, 0 failed, 0 skipped)
 - Page Object Model with dedicated page objects and a shared `BasePage`
-- Explicit waits only - no hard-coded `time.sleep()`
+- Explicit waits only - no `time.sleep()` used for waiting
+- Configurable `ACTION_DELAY` (default 2s, demo-only) to slow down browser actions for presentations; set to 0 for normal runs
 - Effect-based click retries (`click_until`) to avoid SPA hydration races
 - Automatic screenshot capture on failure, embedded directly into a self-contained HTML report
 - **9 application defects** documented with reproducible evidence
@@ -30,7 +31,7 @@ UI test automation framework for [SauceDemo](https://www.saucedemo.com/), built 
 ```
 SauceDemo_Automation_Project/
 ├── config/
-│   └── config.py                 # BASE_URL, timeouts, headless flag
+│   └── config.py                 # BASE_URL, timeouts, headless flag, ACTION_DELAY
 ├── pages/
 │   ├── base_page.py              # shared waits, click_until, helpers
 │   ├── login_page.py
@@ -151,6 +152,7 @@ Full details, steps to reproduce, and evidence: `reports/defect_report.md`.
 
 ## Robustness notes
 
+- `BasePage.pause()` applies `Config.ACTION_DELAY` seconds after important actions (username, password, login, add/remove cart, checkout, checkout info, order completion, logout) so demonstrations are easy to follow. It is a presentation aid only and never used for synchronization; set `ACTION_DELAY = 0` (or `1`/`3`) in `config/config.py` to adjust or disable it.
 - `BasePage.click_until()` retries a click until the expected effect is observed (URL change, element state, cart count). This fixed lost first clicks caused by React hydration timing.
 - Each session uses an isolated temporary Chrome profile, which avoids Chrome startup contention on Windows.
 - Page load and element waits are explicit and configurable in `config/config.py`.

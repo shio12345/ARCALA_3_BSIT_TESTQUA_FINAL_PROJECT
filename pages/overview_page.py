@@ -56,6 +56,7 @@ class OverviewPage(BasePage):
         self.click_until(
             self.FINISH_BUTTON, EC.url_contains("checkout-complete.html")
         )
+        self.pause()
         return self
 
     def click_cancel(self):

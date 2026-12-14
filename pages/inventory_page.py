@@ -63,10 +63,12 @@ class InventoryPage(BasePage):
 
     def add_product_to_cart(self, name):
         self._click_product_button(name, "Remove")
+        self.pause()
         return self
 
     def remove_product_from_cart(self, name):
         self._click_product_button(name, "Add to cart")
+        self.pause()
         return self
 
     def get_product_button_text(self, name):
@@ -105,10 +107,12 @@ class InventoryPage(BasePage):
         from pages.login_page import LoginPage
 
         self.open_menu()
+        self.pause()
         self.click_until(
             self.LOGOUT_LINK,
             EC.visibility_of_element_located(LoginPage.USERNAME_INPUT),
         )
+        self.pause()
         return LoginPage(self.driver).wait_for_load()
 
     def _click_product_button(self, name, expected_text):

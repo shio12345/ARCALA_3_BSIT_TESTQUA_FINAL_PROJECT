@@ -77,6 +77,7 @@ class CartPage(BasePage):
         self.click_until(
             self.CHECKOUT_BUTTON, EC.url_contains("checkout-step-one.html")
         )
+        self.pause()
         return self
 
     def wait_for_checkout(self):

@@ -38,10 +38,12 @@ class LoginPage(BasePage):
 
     def enter_username(self, username):
         self.type_text(self.USERNAME_INPUT, username)
+        self.pause()
         return self
 
     def enter_password(self, password):
         self.type_text(self.PASSWORD_INPUT, password)
+        self.pause()
         return self
 
     def click_login(self):
@@ -52,6 +54,7 @@ class LoginPage(BasePage):
                 EC.visibility_of_element_located(self.ERROR_MESSAGE),
             ),
         )
+        self.pause()
         return self
 
     def login(self, username, password):

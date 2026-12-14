@@ -16,6 +16,11 @@ class BasePage:
         self.driver.get(url)
         return self
 
+    def pause(self):
+        if Config.ACTION_DELAY:
+            time.sleep(Config.ACTION_DELAY)
+        return self
+
     def find_visible(self, locator):
         return self.wait.until(EC.visibility_of_element_located(locator))
 
